@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+venvroberta/
+*.env
+.env.local
+
+.venvroberta
+
+# Uploads
+uploads/
+*.xlsx
+*.xls
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.vscode/
+*.tmp
+*.swo
+
+# OS
+.DS_Store
+
+
+
+
+
+
+
+
+
+
+

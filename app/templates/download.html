@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-6 offset-md-3 text-center">
+        <h1 class="mb-4">Prediction Complete</h1>
+        <p>Your file has been processed and is ready for download.</p>
+        <a href="/download/{{ output_file }}" class="btn btn-primary">Download Predictions</a>
+        <form action="/back" method="post" class="mt-3">
+            <button type="submit" class="btn btn-secondary">Back to Upload</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
+

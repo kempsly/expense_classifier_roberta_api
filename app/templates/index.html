@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-6 offset-md-3">
+        <h1 class="text-center mb-4">Expense Prediction</h1>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="file" class="form-label">Upload Excel File</label>
+                <input type="file" class="form-control" id="file" name="file" accept=".xlsx, .xls" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Upload File</button>
+        </form>
+
+        {% if file_uploaded %}
+        <form action="/predict" method="post" class="mt-4">
+            <input type="hidden" name="file_path" value="{{ file_path }}">
+            <button type="submit" class="btn btn-success w-100">Process and Predict</button>
+        </form>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
